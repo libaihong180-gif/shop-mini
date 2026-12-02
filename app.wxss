@@ -1,0 +1,63 @@
+/* ShopMini 全局样式 */
+page {
+  --brand: #ff6b35;
+  --brand-deep: #f4511e;
+  --brand-soft: #fff1e9;
+  --ink: #1d2129;
+  --ink-2: #4e5969;
+  --sub: #9aa0aa;
+  --line: #f0f1f4;
+  --bg: #f5f6f8;
+  background: #f5f6f8;
+  color: #1d2129;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+
+.page { min-height: 100vh; padding-bottom: 40rpx; }
+.card { background: #fff; border-radius: 24rpx; box-shadow: 0 6rpx 20rpx rgba(29,33,41,.04); }
+.row { display: flex; align-items: center; }
+.between { display: flex; align-items: center; justify-content: space-between; }
+
+.btn-primary {
+  background: linear-gradient(135deg, #ff8a50, #f4511e);
+  color: #fff; border-radius: 40rpx; font-weight: 700;
+  box-shadow: 0 8rpx 18rpx rgba(255,107,53,.24);
+}
+.btn-primary::after { border: 0; }
+.btn-ghost { background: #fff; border: 1rpx solid #e3e5ea; border-radius: 40rpx; color: #4e5969; }
+.btn-ghost::after { border: 0; }
+
+.price { color: #ff6b35; font-weight: 800; }
+.price .cur { font-size: 24rpx; }
+.price .int { font-size: 36rpx; }
+.origin { color: #b8bdc6; font-size: 22rpx; text-decoration: line-through; margin-left: 10rpx; }
+.pill { display: inline-block; padding: 4rpx 12rpx; border-radius: 10rpx; font-size: 20rpx; font-weight: 700; }
+.pill.brand { background: #fff1e9; color: #f4511e; }
+
+.tag { display: inline-block; font-size: 20rpx; padding: 4rpx 10rpx; border-radius: 8rpx; }
+.tag.brand { background: #fff1e9; color: #ff6b35; }
+.tag.blue { background: #eef1ff; color: #5b7cfa; }
+.tag.green { background: #e8f8ef; color: #07a85a; }
+.tag.gray { background: #f2f3f5; color: #9aa0aa; }
+
+.empty { text-align: center; padding: 140rpx 40rpx; color: #b5bac3; }
+.empty .ei { font-size: 100rpx; margin-bottom: 24rpx; }
+.empty .t { font-size: 28rpx; margin: 8rpx 0; }
+
+.section-title { display: flex; align-items: baseline; justify-content: space-between; padding: 32rpx 28rpx 16rpx; }
+.section-title .h { font-size: 30rpx; font-weight: 800; }
+.section-title .h::before { content: ''; display: inline-block; width: 8rpx; height: 28rpx; border-radius: 4rpx; background: #ff6b35; margin-right: 14rpx; vertical-align: -4rpx; }
+.section-title .m { font-size: 22rpx; color: #9aa0aa; }
+
+.counter { display: flex; align-items: center; }
+.counter button { width: 48rpx; height: 48rpx; border-radius: 12rpx; background: #f3f4f7; color: #5b6270; font-size: 30rpx; line-height: 1; padding: 0; display: flex; align-items: center; justify-content: center; }
+.counter button::after { border: 0; }
+.counter .num { min-width: 56rpx; text-align: center; font-size: 24rpx; font-weight: 700; }
+
+.checkbox { width: 38rpx; height: 38rpx; border-radius: 50%; border: 3rpx solid #d3d7de; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 22rpx; flex: none; }
+.checkbox.on { background: #ff6b35; border-color: #ff6b35; }
+
+.thumb { display: flex; align-items: center; justify-content: center; border-radius: 16rpx; flex: none; }
+.ellipsis { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

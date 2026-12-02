@@ -1,0 +1,28 @@
+.head { padding: 24rpx 28rpx; font-size: 34rpx; font-weight: 800; background: #fff; border-bottom: 2rpx solid #f0f1f4; }
+.head .cnt { font-size: 22rpx; color: #9aa0aa; font-weight: 400; margin-left: 14rpx; }
+.list { padding: 20rpx 24rpx; display: flex; flex-direction: column; gap: 20rpx; }
+.item { background: #fff; border-radius: 24rpx; padding: 22rpx; display: flex; gap: 18rpx; align-items: flex-start; box-shadow: 0 6rpx 20rpx rgba(29,33,41,.04); }
+.cb { width: 38rpx; height: 38rpx; border-radius: 50%; border: 3rpx solid #d3d7de; flex: none; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 22rpx; margin-top: 76rpx; }
+.cb.on { background: #ff6b35; border-color: #ff6b35; }
+.thumb { width: 164rpx; height: 164rpx; border-radius: 20rpx; display: flex; align-items: center; justify-content: center; font-size: 84rpx; flex: none; }
+.meta { flex: 1; min-width: 0; }
+.name { font-size: 26rpx; font-weight: 700; }
+.sku { display: inline-block; margin-top: 8rpx; background: #f4f5f7; color: #8b929e; font-size: 20rpx; padding: 4rpx 12rpx; border-radius: 8rpx; }
+.bottom { display: flex; align-items: flex-end; justify-content: space-between; margin-top: 20rpx; }
+.ops { display: flex; align-items: center; gap: 16rpx; }
+.del { color: #c2c7d0; font-size: 28rpx; }
+
+.bar { height: 116rpx; background: #fff; border-top: 2rpx solid #f0f1f4; display: flex; align-items: center; gap: 18rpx; padding: 0 24rpx; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; }
+.all { display: flex; align-items: center; gap: 12rpx; font-size: 24rpx; font-weight: 600; }
+.all .cb { margin-top: 0; }
+.sum { flex: 1; text-align: right; font-size: 22rpx; color: #9aa0aa; }
+.sum .total { display: block; font-size: 34rpx; font-weight: 800; color: #ff6b35; }
+.checkout { width: 220rpx; height: 76rpx; line-height: 76rpx; border-radius: 40rpx; font-size: 28rpx; color: #fff; }
+.checkout::after { border: 0; }
+
+.empty { text-align: center; padding: 160rpx 40rpx; color: #b5bac3; }
+.empty .ei { font-size: 110rpx; }
+.empty .t { font-size: 28rpx; margin-top: 20rpx; }
+.empty .t2 { font-size: 22rpx; margin-top: 8rpx; }
+.go { margin-top: 40rpx; width: 240rpx; height: 76rpx; line-height: 76rpx; border-radius: 40rpx; font-size: 28rpx; color: #fff; }
+.go::after { border: 0; }

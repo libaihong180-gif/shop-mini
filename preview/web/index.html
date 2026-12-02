@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff6b35">
+  <title>ShopMini · 微信商城小程序演示</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-layout">
+
+    <!-- 左侧演示控制台 -->
+    <aside class="side">
+      <div class="side-head">
+        <div class="logo-shape">S</div>
+        <div>
+          <h1>ShopMini</h1>
+          <p>微信商城小程序 · 交互演示</p>
+        </div>
+      </div>
+
+      <div class="side-block">
+        <div class="side-label">运行形态</div>
+        <div class="mode-switch" id="modeSwitch">
+          <button type="button" data-mode="user" class="active">🛒 用户端</button>
+          <button type="button" data-mode="merchant">🏪 商家端</button>
+        </div>
+      </div>
+
+      <div class="side-block">
+        <div class="side-label">快捷入口</div>
+        <div class="quick-nav" id="quickNav"></div>
+      </div>
+
+      <div class="side-block grow">
+        <div class="side-label">演示说明</div>
+        <div class="hint-card">
+          <p>这是一份<b>可真实操作</b>的商城小程序演示。左侧切换用户端 / 商家端，手机内完成完整购物链路。</p>
+          <ul>
+            <li>选规格 → 加购物车 → 结算下单</li>
+            <li>付款 → 商家发货 → 确认收货</li>
+            <li>商家端上下架、发货、看数据</li>
+          </ul>
+        </div>
+      </div>
+
+      <button type="button" class="reset-btn" id="resetBtn">↺ 重置演示数据</button>
+      <div class="side-foot">ShopMini v1.0 · 原生小程序 + H5 双形态</div>
+    </aside>
+
+    <!-- 右侧手机模拟器 -->
+    <main class="stage">
+      <div class="stage-orbit orbit-a"></div>
+      <div class="stage-orbit orbit-b"></div>
+
+      <div class="phone" id="phone">
+        <div class="phone-buttons">
+          <span class="btn-silent"></span><span class="btn-volume-up"></span><span class="btn-volume-down"></span><span class="btn-power"></span>
+        </div>
+        <div class="phone-screen">
+          <div class="notch"><span class="notch-cam"></span></div>
+          <div class="statusbar" id="statusbar">
+            <span class="status-time" id="clock">9:41</span>
+            <span class="status-icons">
+              <svg width="16" height="11" viewBox="0 0 16 11" aria-hidden="true"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4" y="5" width="3" height="6" rx="1"/><rect x="8" y="2" width="3" height="9" rx="1"/><rect x="12" y="0" width="3" height="11" rx="1"/></svg>
+              <svg width="15" height="11" viewBox="0 0 15 11" aria-hidden="true"><path d="M7.5 10.5 0.7 3.7a9.6 9.6 0 0 1 13.6 0L7.5 10.5Z" opacity=".95"/></svg>
+              <span class="battery"><span class="battery-level"></span></span>
+            </span>
+          </div>
+          <div class="viewport" id="viewport"></div>
+          <div class="tabbar" id="tabbar"></div>
+          <div class="home-indicator"></div>
+        </div>
+      </div>
+
+      <div class="stage-caption" id="stageCaption">首页 · 商城精选</div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <div class="modal-mask" id="modalMask"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

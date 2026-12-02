@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# H5 预览运行时状态（由种子数据自动生成）
+preview/state.json
+preview/state.json.tmp
+
+# 微信开发者工具
+project.private.config.json
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 前端依赖（本项目零依赖，预留）
+node_modules/

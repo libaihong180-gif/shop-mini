@@ -1,0 +1,30 @@
+.tabs { display: flex; background: #fff; border-bottom: 2rpx solid #f0f1f4; position: sticky; top: 0; z-index: 10; }
+.tab { flex: 1; text-align: center; padding: 22rpx 0; font-size: 24rpx; color: #7d8492; font-weight: 600; position: relative; }
+.tab.on { color: #ff6b35; font-weight: 800; }
+.tab.on::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 40rpx; height: 6rpx; border-radius: 6rpx; background: #ff6b35; }
+
+.list { padding: 20rpx 24rpx; display: flex; flex-direction: column; gap: 20rpx; }
+.ocard { background: #fff; border-radius: 24rpx; padding: 24rpx; box-shadow: 0 6rpx 20rpx rgba(29,33,41,.04); }
+.top { display: flex; justify-content: space-between; align-items: center; padding-bottom: 18rpx; border-bottom: 2rpx solid #f0f1f4; font-size: 22rpx; color: #9aa0aa; }
+.st { font-size: 24rpx; font-weight: 800; }
+.st.unpaid { color: #ff7d00; }
+.st.unshipped { color: #5b7cfa; }
+.st.unreceived { color: #00a870; }
+.st.done { color: #a3a8b3; }
+.goods { display: flex; gap: 18rpx; padding: 20rpx 0; }
+.thumb { width: 116rpx; height: 116rpx; border-radius: 16rpx; display: flex; align-items: center; justify-content: center; font-size: 60rpx; flex: none; }
+.gn { flex: 1; font-size: 26rpx; font-weight: 700; }
+.gn .s { display: block; color: #9aa0aa; font-size: 20rpx; font-weight: 400; margin-top: 6rpx; }
+.gp { text-align: right; font-size: 26rpx; font-weight: 700; }
+.gp .q { display: block; color: #9aa0aa; font-size: 20rpx; font-weight: 400; margin-top: 6rpx; }
+.total { text-align: right; font-size: 22rpx; color: #9aa0aa; padding-bottom: 18rpx; }
+.total .big { font-size: 30rpx; font-weight: 800; color: #1d2129; margin-left: 8rpx; }
+.acts { display: flex; justify-content: flex-end; gap: 14rpx; border-top: 2rpx solid #f0f1f4; padding-top: 18rpx; }
+.acts button { margin: 0; padding: 0 26rpx; height: 60rpx; line-height: 56rpx; border-radius: 30rpx; font-size: 22rpx; font-weight: 700; }
+.acts button::after { border: 0; }
+.ghost { border: 2rpx solid #e3e5ea; background: #fff; color: #4e5969; }
+.main { background: #ff6b35; color: #fff; }
+
+.empty { text-align: center; padding: 180rpx 40rpx; color: #b5bac3; }
+.empty .ei { font-size: 110rpx; }
+.empty .t { font-size: 28rpx; margin-top: 20rpx; }

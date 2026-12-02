@@ -1,0 +1,37 @@
+<view class="page">
+  <view class="cover" style="background:{{product.gradient}}">
+    <view class="em">{{product.emoji}}</view>
+  </view>
+
+  <view class="body">
+    <view class="price-row">
+      <text class="price"><text class="cur">¥</text><text class="int">{{sku.price}}</text></text>
+      <text class="origin">¥{{product.originalPrice}}</text>
+      <text class="pill brand">{{product.tag}}</text>
+    </view>
+    <view class="name">{{product.name}}</view>
+    <view class="sub">{{product.subtitle}} · 已售 {{product.sales}} · 评分 {{product.rating}}</view>
+    <view class="tags"><text>七天无理由</text><text>正品保障</text><text>极速发货</text></view>
+
+    <view class="row">
+      <text class="k">选择</text>
+      <view class="skus">
+        <view class="sku {{item.id === sku.id ? 'on' : ''}}" wx:for="{{product.skus}}" wx:key="id"
+              bindtap="pickSku" data-id="{{item.id}}">{{item.name}}</view>
+      </view>
+    </view>
+    <view class="row"><text class="k">配送</text><text class="v">浙江杭州 至 全国 · 包邮</text><text class="arrow">›</text></view>
+    <view class="row"><text class="k">服务</text><text class="v">由 ShopMini 官方旗舰店 发货并提供售后</text></view>
+
+    <view class="desc-title">商品详情</view>
+    <view class="desc">{{product.desc}}</view>
+    <view class="service"><text><text class="ok">✓</text> 正品保障</text><text><text class="ok">✓</text> 七天退换</text><text><text class="ok">✓</text> 极速退款</text></view>
+  </view>
+
+  <view class="footer">
+    <button class="mini" bindtap="goHome"><view class="i">🏠</view><view>首页</view></button>
+    <button class="mini" bindtap="addCart"><view class="i">🛒</view><view>加购</view></button>
+    <button class="ghost" bindtap="addCart">加入购物车</button>
+    <button class="primary" bindtap="buyNow">立即购买</button>
+  </view>
+</view>

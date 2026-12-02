@@ -1,0 +1,39 @@
+<view class="page">
+  <view class="block" bindtap="pickAddress">
+    <view class="bt">收货地址<text class="more">切换 ›</text></view>
+    <view class="addr">
+      <text class="pin">📍</text>
+      <view class="ac">
+        <view class="who">{{address.name}}<text class="ph">{{address.phone}}</text></view>
+        <view class="dt">{{address.detail}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="block">
+    <view class="bt">商品清单<text class="more">{{items.length}} 种商品</text></view>
+    <view class="goods" wx:for="{{items}}" wx:key="skuId">
+      <view class="thumb" style="background:{{item.gradient}}">{{item.emoji}}</view>
+      <view class="n">{{item.name}}<text class="s">{{item.skuName}}</text></view>
+      <view class="p">¥{{item.amount}}<text class="q">×{{item.qty}}</text></view>
+    </view>
+  </view>
+
+  <view class="block">
+    <view class="line"><text>配送方式</text><text class="v">普通快递 · 免运费</text></view>
+    <view class="line" bindtap="pickCoupon"><text>优惠券</text><text class="v {{coupon ? '' : 'muted'}}">{{couponText}}</text></view>
+    <view class="line"><text>商品金额</text><text class="muted">¥{{goods}}</text></view>
+    <view class="line"><text>优惠减免</text><text class="discount">-¥{{discount}}</text></view>
+    <view class="total">实付款<text class="big">¥{{total}}</text></view>
+  </view>
+
+  <view class="block">
+    <view class="bt">订单备注</view>
+    <input class="note" placeholder="选填：如有特殊要求请备注" bindinput="onNote" value="{{note}}"/>
+  </view>
+
+  <view class="footer">
+    <view class="amt">实付款<text class="big">¥{{total}}</text></view>
+    <button class="submit" bindtap="submit">提交订单</button>
+  </view>
+</view>

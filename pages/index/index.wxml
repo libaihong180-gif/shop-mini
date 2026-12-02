@@ -1,0 +1,60 @@
+<view class="page">
+  <view class="top">
+    <view class="logo">S</view>
+    <view class="loc">杭州<text class="lo-sub">配送至</text></view>
+    <view class="search" bindtap="onSearch">🔍 搜索好物</view>
+  </view>
+
+  <view class="banner-wrap">
+    <swiper class="banner" indicator-dots="{{true}}" indicator-color="rgba(255,255,255,.5)"
+            indicator-active-color="#ffffff" autoplay="{{true}}" circular="{{true}}" interval="4200">
+      <swiper-item wx:for="{{banners}}" wx:key="id">
+        <view class="bn" style="background:{{item.gradient}}">
+          <view class="badge">{{item.badge}}</view>
+          <view class="copy">
+            <view class="bt">{{item.title}}</view>
+            <view class="bs">{{item.sub}}</view>
+            <view class="go">立即抢购 →</view>
+          </view>
+          <view class="em">{{item.emoji}}</view>
+        </view>
+      </swiper-item>
+    </swiper>
+  </view>
+
+  <view class="cats">
+    <view class="cat" wx:for="{{categories}}" wx:key="id" bindtap="onCat" data-id="{{item.id}}">
+      <view class="ci">{{item.emoji}}</view>
+      <view class="ct">{{item.name}}</view>
+    </view>
+  </view>
+
+  <view class="notice">
+    <text class="tag">公告</text>
+    <text class="txt">秋日焕新季进行中，全场满 199 减 30，新客首单再减 10 元</text>
+    <text>›</text>
+  </view>
+
+  <view class="section-title">
+    <text class="h">{{catName}}</text>
+    <text class="m">{{products.length}} 件好物</text>
+  </view>
+
+  <view class="goods">
+    <view class="gcard" wx:for="{{products}}" wx:key="id" bindtap="openDetail" data-id="{{item.id}}">
+      <view class="cover" style="background:{{item.gradient}}">
+        <text class="em">{{item.emoji}}</text>
+        <text class="tag">{{item.tag}}</text>
+      </view>
+      <view class="info">
+        <view class="name">{{item.name}}</view>
+        <view class="meta">
+          <text class="price"><text class="cur">¥</text><text class="int">{{item.price}}</text></text>
+          <text class="sales">已售 {{item.sales}}</text>
+          <button class="add" catchtap="quickAdd" data-id="{{item.id}}">+</button>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="end">— 已经到底啦 —</view>
+</view>

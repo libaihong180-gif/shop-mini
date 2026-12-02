@@ -1,0 +1,44 @@
+<view class="page">
+  <view class="head">购物车<text class="cnt">共 {{count}} 件商品</text></view>
+
+  <block wx:if="{{cart.length}}">
+    <view class="list">
+      <view class="item" wx:for="{{cart}}" wx:key="skuId">
+        <view class="cb {{item.selected ? 'on' : ''}}" bindtap="toggle" data-idx="{{index}}">{{item.selected ? '✓' : ''}}</view>
+        <view class="thumb" style="background:{{item.gradient}}">{{item.emoji}}</view>
+        <view class="meta">
+          <view class="name ellipsis">{{item.name}}</view>
+          <text class="sku">{{item.skuName}}</text>
+          <view class="bottom">
+            <text class="price"><text class="cur">¥</text><text class="int">{{item.price}}</text></text>
+            <view class="ops">
+              <view class="counter">
+                <button bindtap="minus" data-idx="{{index}}" disabled="{{item.qty <= 1}}">−</button>
+                <text class="num">{{item.qty}}</text>
+                <button bindtap="plus" data-idx="{{index}}">+</button>
+              </view>
+              <view class="del" bindtap="remove" data-idx="{{index}}">🗑</view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <view class="bar">
+      <view class="all" bindtap="toggleAll">
+        <view class="cb {{all ? 'on' : ''}}">{{all ? '✓' : ''}}</view>全选
+      </view>
+      <view class="sum">合计<text class="total">¥{{total}}</text></view>
+      <button class="checkout" bindtap="checkout">结算({{selCount}})</button>
+    </view>
+  </block>
+
+  <block wx:else>
+    <view class="empty">
+      <view class="ei">🛒</view>
+      <view class="t">购物车还是空的</view>
+      <view class="t2">去挑几件喜欢的商品吧</view>
+      <button class="go" bindtap="goHome">去逛逛</button>
+    </view>
+  </block>
+</view>

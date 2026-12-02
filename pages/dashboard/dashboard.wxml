@@ -1,0 +1,49 @@
+<view class="page">
+  <view class="stats">
+    <view class="s">
+      <view class="k">今日销售额</view>
+      <view class="v"><text class="u">¥</text>{{stats.todaySales}}</view>
+      <view class="d">↑ 12.8% 较昨日</view>
+    </view>
+    <view class="s">
+      <view class="k">今日订单数</view>
+      <view class="v">{{stats.todayOrders}}<text class="u"> 单</text></view>
+      <view class="d">↑ 8.4% 较昨日</view>
+    </view>
+    <view class="s">
+      <view class="k">访客数</view>
+      <view class="v">{{stats.visitors}}</view>
+      <view class="d">↑ 15.2% 较昨日</view>
+    </view>
+    <view class="s">
+      <view class="k">支付转化率</view>
+      <view class="v">{{stats.conversion}}<text class="u">%</text></view>
+      <view class="d">↑ 1.6% 较昨日</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="hd">近 7 日销售额<text>单位：元</text></view>
+    <view class="bars">
+      <view class="col" wx:for="{{chart}}" wx:key="label">
+        <view class="val">{{item.val}}</view>
+        <view class="bar" style="height:{{item.h}}rpx"></view>
+        <view class="lbl">{{item.label}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="hd">转化漏斗<text>访客 → 支付</text></view>
+    <view class="funnel">
+      <view class="f"><view class="b b1">3,860</view><view class="l">商品访客</view></view>
+      <view class="f"><view class="b b2">1,240</view><view class="l">加购人数</view></view>
+      <view class="f"><view class="b b3">162</view><view class="l">支付订单</view></view>
+    </view>
+  </view>
+
+  <view class="quick">
+    <button bindtap="goProducts">📦 商品管理</button>
+    <button bindtap="goOrders">🧾 订单管理</button>
+  </view>
+</view>

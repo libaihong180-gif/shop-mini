@@ -1,0 +1,17 @@
+.o { background: #fff; border-radius: 24rpx; margin: 20rpx 24rpx; padding: 24rpx; box-shadow: 0 6rpx 20rpx rgba(29,33,41,.04); }
+.top { display: flex; justify-content: space-between; align-items: center; font-size: 22rpx; color: #9aa0aa; }
+.st { font-size: 24rpx; font-weight: 800; }
+.st.unpaid { color: #ff7d00; }
+.st.unshipped { color: #5b7cfa; }
+.st.unreceived { color: #00a870; }
+.st.done { color: #a3a8b3; }
+.mid { display: flex; gap: 16rpx; align-items: center; margin: 20rpx 0 12rpx; }
+.em { font-size: 48rpx; }
+.nm { flex: 1; font-size: 26rpx; font-weight: 700; }
+.p { font-size: 26rpx; font-weight: 800; }
+.addr { font-size: 20rpx; color: #9aa0aa; line-height: 1.5; }
+.bot { display: flex; justify-content: space-between; align-items: center; border-top: 2rpx solid #f0f1f4; margin-top: 16rpx; padding-top: 16rpx; }
+.amt { font-size: 26rpx; font-weight: 800; color: #ff6b35; }
+.bot button { margin: 0; padding: 0 28rpx; height: 60rpx; line-height: 56rpx; border-radius: 30rpx; font-size: 22rpx; font-weight: 700; color: #fff; background: #ff6b35; }
+.bot button::after { border: 0; }
+.done { font-size: 22rpx; color: #b5bac3; }

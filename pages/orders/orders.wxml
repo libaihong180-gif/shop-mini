@@ -1,0 +1,33 @@
+<view class="page">
+  <view class="tabs">
+    <view class="tab {{filter === f.id ? 'on' : ''}}" wx:for="{{filters}}" wx:key="id"
+          bindtap="setFilter" data-id="{{f.id}}">{{f.name}}</view>
+  </view>
+
+  <view class="list" wx:if="{{orders.length}}">
+    <view class="ocard" wx:for="{{orders}}" wx:key="id">
+      <view class="top">
+        <text class="no">订单号 {{item.no}}</text>
+        <text class="st {{item.status}}">{{item.statusText}}</text>
+      </view>
+      <view class="goods" wx:for="{{item.items}}" wx:for-item="g" wx:key="productId">
+        <view class="thumb" style="background:{{g.gradient}}">{{g.emoji}}</view>
+        <view class="gn">{{g.name}}<text class="s">{{g.skuName}}</text></view>
+        <view class="gp">¥{{g.price}}<text class="q">×{{g.qty}}</text></view>
+      </view>
+      <view class="total">共 {{item.count}} 件 合计<text class="big">¥{{item.totalText}}</text></view>
+      <view class="acts">
+        <button wx:if="{{item.canPay}}" class="ghost" bindtap="cancel" data-id="{{item.id}}">取消订单</button>
+        <button wx:if="{{item.canPay}}" class="main" bindtap="pay" data-id="{{item.id}}">立即付款</button>
+        <button wx:if="{{item.canRemind}}" class="ghost" bindtap="remind">提醒发货</button>
+        <button wx:if="{{item.canReceive}}" class="main" bindtap="receive" data-id="{{item.id}}">确认收货</button>
+        <button wx:if="{{item.canRebuy}}" class="ghost" bindtap="rebuy" data-id="{{item.id}}">再次购买</button>
+      </view>
+    </view>
+  </view>
+
+  <view class="empty" wx:else>
+    <view class="ei">📭</view>
+    <view class="t">暂无相关订单</view>
+  </view>
+</view>

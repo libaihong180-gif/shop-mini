@@ -1,0 +1,43 @@
+<view class="page">
+  <view class="hero">
+    <view class="profile">
+      <view class="avatar">👩</view>
+      <view class="who">
+        <view class="nick">林小满</view>
+        <view class="sub">Hi，今天也要好好生活呀</view>
+      </view>
+      <view class="vip">✦ 会员</view>
+    </view>
+    <view class="stats">
+      <view><text class="b">12</text><text class="l">优惠券</text></view>
+      <view><text class="b">2860</text><text class="l">积分</text></view>
+      <view><text class="b">8</text><text class="l">收藏</text></view>
+    </view>
+  </view>
+
+  <view class="orders">
+    <view class="hd">我的订单<text bindtap="allOrders">全部订单 ›</text></view>
+    <view class="grid">
+      <view class="o" bindtap="goOrder" data-filter="unpaid"><view class="i">💰</view>待付款<text class="badge" wx:if="{{counts.unpaid}}">{{counts.unpaid}}</text></view>
+      <view class="o" bindtap="goOrder" data-filter="unshipped"><view class="i">📦</view>待发货<text class="badge" wx:if="{{counts.unshipped}}">{{counts.unshipped}}</text></view>
+      <view class="o" bindtap="goOrder" data-filter="unreceived"><view class="i">🚚</view>待收货<text class="badge" wx:if="{{counts.unreceived}}">{{counts.unreceived}}</text></view>
+      <view class="o" bindtap="goOrder" data-filter="done"><view class="i">✅</view>已完成<text class="badge" wx:if="{{counts.done}}">{{counts.done}}</text></view>
+    </view>
+  </view>
+
+  <view class="tools">
+    <view class="hd">常用工具</view>
+    <view class="grid">
+      <view class="t" bindtap="goCoupons"><view class="i">🎟️</view>优惠券</view>
+      <view class="t" bindtap="goAddress"><view class="i">📍</view>地址管理</view>
+      <view class="t" bindtap="allOrders"><view class="i">🧾</view>我的订单</view>
+      <view class="t" bindtap="goCart"><view class="i">🛒</view>购物车</view>
+      <view class="t" bindtap="goDashboard"><view class="i">📊</view>数据概览</view>
+      <view class="t" bindtap="goProducts"><view class="i">📦</view>商品管理</view>
+      <view class="t" bindtap="goMOrders"><view class="i">🧾</view>订单管理</view>
+      <view class="t" bindtap="reset"><view class="i">↺</view>重置数据</view>
+    </view>
+  </view>
+
+  <button class="logout" bindtap="logout">退出登录</button>
+</view>

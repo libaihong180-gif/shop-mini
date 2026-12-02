@@ -1,0 +1,14 @@
+<view class="page">
+  <view class="cp" wx:for="{{coupons}}" wx:key="id">
+    <view class="left">
+      <view class="amt"><text>¥</text>{{item.amount}}</view>
+      <view class="th">满{{item.threshold}}可用</view>
+    </view>
+    <view class="right">
+      <view class="t">{{item.title}}</view>
+      <view class="d">{{item.desc}}</view>
+      <view class="e">有效期至 {{item.expire}}</view>
+    </view>
+  </view>
+  <view class="tip">优惠券在结算页自动适用，满足门槛即可抵扣</view>
+</view>
